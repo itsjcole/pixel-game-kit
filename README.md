@@ -1,28 +1,46 @@
-# GamRef Asset Packs
+# Pixel Game Kit
 
-Public **mirror** of three MIT open-source pixel / VFX packs used by [GamRef](https://github.com/itsjcole) MCP (`list_assets` / `get_asset`).
+One kit for **shipping pixel games with AI**: characters & tiles, combat VFX, and lit scenes/loops — in a single clone.
 
-> **Not GamRef-original art.** We redistribute for reliable agent downloads. Keep each pack’s `LICENSE` (and `NOTICE.md` when present).
+Point your coding agent at this repo and build. Most pixel-game production work fits in these three layers.
 
-## Layout
+## What’s inside
 
-| Folder | Upstream | Role |
-|--------|----------|------|
-| [`pixelfx/`](./pixelfx) | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | Coded pixel VFX + export tools |
-| [`pixelcore/`](./pixelcore) | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | Lit pixel scene engine + agent skill |
-| [`pixel-art/`](./pixel-art) | [ervareza/agent-skill-pixel-art](https://github.com/ervareza/agent-skill-pixel-art) | PixelForge pipeline (Python) |
+| Folder | You use it for |
+|--------|----------------|
+| [`pixel-art/`](./pixel-art) | Characters, walk cycles, tilesets, UI chrome, procedural sprites (Python pipeline) |
+| [`pixelfx/`](./pixelfx) | Hit sparks, explosions, status FX, UI juice — coded effects + sheet export |
+| [`pixelcore/`](./pixelcore) | Lit multi-plane scenes, loops, posters, full-screen looks (WebGL2 engine + skill) |
 
-## Download
+**Typical agent flow:** generate base sprites (`pixel-art`) → add impact/VFX (`pixelfx`) → compose scenes & motion (`pixelcore`).
+
+## Quick start
 
 ```bash
-# whole mono-repo
-git clone --depth 1 https://github.com/itsjcole/gamref-asset-packs.git
-# or zip
-curl -L https://codeload.github.com/itsjcole/gamref-asset-packs/zip/refs/heads/main -o packs.zip
+git clone --depth 1 https://github.com/itsjcole/pixel-game-kit.git
+cd pixel-game-kit
 ```
 
-GamRef servers may also serve per-pack archives from a synced checkout (`pixelfx/`, `pixelcore/`, `pixel-art/` as siblings).
+Or grab the release zip: [Releases](https://github.com/itsjcole/pixel-game-kit/releases).
+
+Then open the folder your task needs and follow that pack’s own `README` / `SKILL.md`.
+
+### Agent prompt (drop-in)
+
+```text
+Use Pixel Game Kit in this workspace.
+- Sprites / tiles / walk cycles → pixel-art/
+- Combat & juice VFX → pixelfx/
+- Lit scenes, loops, posters → pixelcore/
+Keep each pack’s LICENSE when you copy files into the game.
+```
+
+## Requirements (by pack)
+
+- **pixel-art** — Python 3.9+, Pillow  
+- **pixelfx** — Node (export tools); sheets or runtime painter in-game  
+- **pixelcore** — Node 22+, Chrome/Chromium for scripts  
 
 ## License
 
-See root [`NOTICE.md`](./NOTICE.md) and each folder’s `LICENSE`.
+MIT components from open upstream projects, kept in each folder. See [`NOTICE.md`](./NOTICE.md). Keep `LICENSE` (and `NOTICE` where present) when you redistribute.
