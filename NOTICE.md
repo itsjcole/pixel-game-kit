@@ -1,6 +1,6 @@
 # NOTICE
 
-This kit bundles three MIT-licensed open-source projects. **Authors and credits stay with upstream** (and anyone they list). Keep the files below when you ship or redistribute.
+This kit bundles MIT-licensed open-source projects. **Authors and credits stay with upstream** (and anyone they list). Keep the files below when you ship or redistribute.
 
 ## pixel-art/
 
@@ -20,5 +20,10 @@ This kit bundles three MIT-licensed open-source projects. **Authors and credits 
 
 ## plinkfx/
 
-- Source: https://github.com/maximilianfeix/plinkfx
+- Source: https://github.com/maximilianfeix/plinkfx  
 - License: see plinkfx/LICENSE + plinkfx/LICENSE-SOUNDS (CC0 sound definitions)
+
+## earshot/
+
+- Source: https://github.com/Leonxlnx/earshot  
+- License: MIT — `earshot/LICENSE`

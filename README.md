@@ -1,8 +1,8 @@
 # Pixel Game Kit
 
-One kit for **shipping pixel games with AI**: characters & tiles, combat VFX, and lit scenes/loops — in a single clone.
+One kit for **shipping pixel games with AI**: characters & tiles, combat VFX, lit scenes/loops, and coded SFX — in a single clone.
 
-Point your coding agent at this repo and build. Most pixel-game production work fits in these three layers.
+Point your coding agent at this repo and build.
 
 ## What’s inside
 
@@ -11,8 +11,10 @@ Point your coding agent at this repo and build. Most pixel-game production work 
 | [`pixel-art/`](./pixel-art) | Characters, walk cycles, tilesets, UI chrome, procedural sprites (Python pipeline) |
 | [`pixelfx/`](./pixelfx) | Hit sparks, explosions, status FX, UI juice — coded effects + sheet export |
 | [`pixelcore/`](./pixelcore) | Lit multi-plane scenes, loops, posters, full-screen looks (WebGL2 engine + skill) |
+| [`plinkfx/`](./plinkfx) | Game SFX as code + tiny Web Audio player + WAV/OGG export |
+| [`earshot/`](./earshot) | Plain-language SFX for coding agents — CPU synthesis, export audio files |
 
-**Typical agent flow:** generate base sprites (`pixel-art`) → add impact/VFX (`pixelfx`) → compose scenes & motion (`pixelcore`).
+**Typical agent flow:** generate base sprites (`pixel-art`) → add impact/VFX (`pixelfx`) → compose scenes & motion (`pixelcore`) → add SFX (`plinkfx` or `earshot`).
 
 ## Quick start
 
@@ -32,7 +34,8 @@ Use Pixel Game Kit in this workspace.
 - Sprites / tiles / walk cycles → pixel-art/
 - Combat & juice VFX → pixelfx/
 - Lit scenes, loops, posters → pixelcore/
-- Game SFX / 音效 → plinkfx/
+- Catalogued game SFX (Web Audio) → plinkfx/
+- Plain-language SFX for agents (CPU make → wav/ogg) → earshot/
 Keep each pack’s LICENSE when you copy files into the game.
 ```
 
@@ -41,6 +44,8 @@ Keep each pack’s LICENSE when you copy files into the game.
 - **pixel-art** — Python 3.9+, Pillow  
 - **pixelfx** — Node (export tools); sheets or runtime painter in-game  
 - **pixelcore** — Node 22+, Chrome/Chromium for scripts  
+- **plinkfx** — Node/browser Web Audio; optional CLI export  
+- **earshot** — Python 3.10+; `pip install -e ./earshot` then `earshot make "…" -o out.wav`
 
 ## License
 
