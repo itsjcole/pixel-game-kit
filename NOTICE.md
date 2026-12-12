@@ -17,3 +17,8 @@ This kit bundles three MIT-licensed open-source projects. **Authors and credits 
 
 - Source: https://github.com/xikhar/pixelcore  
 - License: MIT — `pixelcore/LICENSE`
+
+## plinkfx/
+
+- Source: https://github.com/maximilianfeix/plinkfx
+- License: see plinkfx/LICENSE + plinkfx/LICENSE-SOUNDS (CC0 sound definitions)

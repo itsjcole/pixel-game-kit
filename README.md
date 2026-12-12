@@ -32,6 +32,7 @@ Use Pixel Game Kit in this workspace.
 - Sprites / tiles / walk cycles → pixel-art/
 - Combat & juice VFX → pixelfx/
 - Lit scenes, loops, posters → pixelcore/
+- Game SFX / 音效 → plinkfx/
 Keep each pack’s LICENSE when you copy files into the game.
 ```
 
